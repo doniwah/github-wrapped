@@ -1,0 +1,10 @@
+{
+  "name": "ngoding-wrapped",
+  "version": "0.1.0",
+  "description": "Kilas balik setahun ngoding dari riwayat Git lokal",
+  "type": "module",
+  "bin": { "ngoding-wrapped": "index.js" },
+  "files": ["index.js", "lib"],
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
